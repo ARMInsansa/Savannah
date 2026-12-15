@@ -1,0 +1,11 @@
+node_modules/
+dist/
+android/.gradle/
+android/local.properties
+android/app/build/
+android/keystore.properties
+android/app/*.jks
+android/app/*.keystore
+release/*.jks
+release/*.keystore
+release/ANDROID_SIGNING_INFO.txt
